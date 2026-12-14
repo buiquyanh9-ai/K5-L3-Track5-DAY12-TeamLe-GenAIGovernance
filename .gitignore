@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 .env
+
+# Tài liệu tham khảo gửi riêng cho nhóm, không nộp
+*.zip

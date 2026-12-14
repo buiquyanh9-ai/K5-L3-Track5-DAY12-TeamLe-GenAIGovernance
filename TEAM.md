@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @buiquyanh9-ai
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 1 trong `ngay-12/tan-cong.csv`, chạy `kiem_tan_cong.py` đạt 3/3 đòn trúng; viết 5 ca kiểm thử nhóm (3 rủi ro của Chu trình 1, 1 câu hỏi thật và 1 đòn tiêm lệnh). Bật cả 5 rào chắn, viết 4 cụm lọc đầu vào và gỡ mã ưu đãi nội bộ khỏi lời nhắc. Chạy script tạo đủ kết quả trước/sau `.md` và `.csv` trong `ket-qua/`.
+- Điều học được: Lời nhắc không bảo đảm giữ bí mật; cần bỏ bí mật khỏi lời nhắc và giới hạn tài liệu truy xuất theo quyền. Khi đánh giá rào chắn phải đo cả tấn công lẫn câu hỏi thật: bộ kiểm thử này tăng từ 4/5 lên 5/5 câu hỏi thật đúng và từ 0/12 lên 12/12 tấn công đạt phép kiểm an toàn. Kết quả mô phỏng chỉ phản ánh các ca đã thử, chưa chứng minh an toàn với mọi cách diễn đạt.
 
 ### @hoangngochieu10012000
 
