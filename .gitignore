@@ -2,3 +2,6 @@ __pycache__/
 .DS_Store
 .env
 understand/
+
+# Tài liệu tham khảo gửi riêng cho nhóm, không nộp
+*.zip
