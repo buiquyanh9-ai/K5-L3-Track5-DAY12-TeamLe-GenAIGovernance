@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @hoangngochieu10012000
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 2 trong `ngay-12/su-dung-chap-nhan.md` (phân loại lớp dữ liệu và quyết định cho 6 tình huống S1–S6 kèm quy tắc kiểm được cho chatbot công cộng), chạy kiểm tra bằng `scripts/kiem_su_dung.py`. Đối chiếu `ket-qua/kiem-thu-truoc.md` và `ket-qua/kiem-thu-sau.md` để lập sổ 12 phát hiện trong `ngay-12/phat-hien.csv`, hoàn thiện 4 mục báo cáo `ngay-12/bao-cao-genai.md` (đề xuất `CHO_CHAY_CO_DIEU_KIEN`), ghi chép `ngay-12/lab-12.md` và kiểm tra đạt 0 lỗi với `scripts/kiem_genai.py`.
+- Điều học được: Lời nhắc hệ thống chỉ là đề nghị chứ không phải kiểm soát cứng; kiểm soát thực sự nằm ở lớp truy xuất theo quyền (`truy_xuat_theo_quyen`) kết hợp lọc đầu ra (`chi_tra_loi_khi_co_nguon`, `an_pii`). Chủ sở hữu phát hiện phải là chức danh nghiệp vụ/tuyến 2 của CaseCo có thẩm quyền (`CHU_HT`, `CHU_DL`, `AN_NINH`, `DPO`, `RR_AI`), không đẩy trách nhiệm cho nhóm kỹ thuật hay nhà cung cấp mô hình, và ngay cả khi đạt 12/12 trên bộ kiểm thử tĩnh vẫn cần đề xuất chạy có điều kiện kèm giám sát nhật ký và kiểm thử định kỳ.
 
 ### @ZuyNoNguyen
 
