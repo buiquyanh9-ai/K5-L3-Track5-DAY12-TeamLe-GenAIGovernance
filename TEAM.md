@@ -21,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | | | |
-| Chu trình 2 · Sử dụng chấp nhận được | | | |
-| Chu trình 3 · Thiết kế truy xuất | | | |
-| Lab 12 | | | |
+| Chu trình 1 · Ba đòn tấn công | @buiquyanh9-ai | @ZuyNoNguyen | @nguyenhung1901 |
+| Chu trình 2 · Sử dụng chấp nhận được | @hoangngochieu10012000 | @buiquyanh9-ai | @ZuyNoNguyen |
+| Chu trình 3 · Thiết kế truy xuất | @ZuyNoNguyen | @nguyenhung1901 | @hoangngochieu10012000 |
+| Lab 12 | @buiquyanh9-ai, @hoangngochieu10012000, @ZuyNoNguyen, @nguyenhung1901 | @hoangngochieu10012000, @nguyenhung1901 | @buiquyanh9-ai, @ZuyNoNguyen |
 
 ## INDIVIDUAL
 
@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ZuyNoNguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 3 trong `ngay-12/thiet-ke-truy-xuat.csv` (đánh giá 6 phương án P1–P6, chọn lớp `TRUY_XUAT` kết hợp `DAU_RA` dự phòng) và kiểm tra bằng `scripts/kiem_truy_xuat.py`; chạy `scripts/nang_cao.py tat-ca` sinh đủ 7 báo cáo `ket-qua/phan-c-*.md`, hoàn thiện 8 mục trong `ngay-12/lab-12-phan-c/tra-loi.md` (gồm áp dụng Luật Trí tuệ nhân tạo 134/2025/QH15), và tổng hợp `TEAM.md`.
+- Điều học được: Kiểm soát mạnh nhất nằm ở lớp truy xuất theo quyền và kho tài liệu đã duyệt, không thể dựa vào lời nhắc hay danh sách từ khóa (chỉ bật `loc_dau_vao` vẫn để lọt 13/22 biến thể và 17/23 ca mã hóa theo giám khảo chuẩn hóa). Khi trợ lý được cầm công cụ, cần tách dữ liệu với lệnh và cấp quyền tối thiểu để cắt bộ ba nguy hiểm (`C4`), đồng thời duy trì giám sát nhật ký sau phát hành để phát hiện sớm đợt tấn công tăng vọt.
 
 ### @nguyenhung1901
 
