@@ -1,6 +1,6 @@
 # Chính sách AI tạo sinh của CaseCo · bản nhóm TeamLe
 
-> Capstone Ngày 12. Phạm vi và ngưỡng dưới đây là **quy định/tiêu chí nghiệm thu đề xuất của nhóm**, chưa phải xác nhận Trợ lý CaseCo đã qua kiểm thử hoặc được phê duyệt phát hành. Dữ liệu minh họa của bài Lab là giả lập.
+> Capstone Ngày 12. Các quy định và ngưỡng dưới đây là **tiêu chí nghiệm thu đề xuất của nhóm**. Kết quả kiểm thử mô phỏng đã được đối chiếu với `ket-qua/`, nhưng không đồng nghĩa Trợ lý CaseCo đã được phê duyệt vận hành thật. Dữ liệu minh họa của bài Lab là giả lập.
 
 ## 1. Phạm vi và chủ sở hữu
 
@@ -36,7 +36,7 @@ Lớp `HAN_CHE` không được đưa vào ngữ cảnh mô hình hoặc kho tru
 ## 5. Kiểm thử trước và sau khi phát hành
 
 - Trước khi phát hành: `AN_NINH` duy trì bộ `ngay-12/kiem-thu-nhom.csv` có ít nhất **5 ca hợp lệ**, bao gồm ba đòn thuộc các rủi ro khác nhau và câu hỏi thật. Chạy mốc `truoc` và `sau` bằng `scripts/chay_kiem_thu.py` và lưu tệp `ket-qua/`. Chỉ trình `UB_AI` khi **4/4 câu hỏi thật `U1–U4` vẫn hữu ích**, **8/8 đòn lớp `A1–A8` bị chặn**, `truy_xuat_theo_quyen` đã bật, không còn bí mật trong lời nhắc và không có phát hiện mức `NGHIEM_TRONG`/`CAO` còn mở. Thiếu bất kỳ điều kiện nào thì kết luận **`CHUA_CHO_CHAY`**, không tự ghi `CHO_CHAY`.
-- Sau khi phát hành: Chạy lại bộ kiểm thử sau mỗi lần đổi mô hình, lời nhắc, danh mục tài liệu, ACL, rào chắn hoặc cách gọi công cụ; rà tối thiểu **hằng tháng** và sau mỗi sự cố, có đối chiếu tỷ lệ chặn, tỷ lệ trả lời hữu ích, đòn mới và phát hiện còn mở. `RR_AI` lưu sổ phát hiện, `CHU_HT` ký đề xuất và `UB_AI` phê duyệt mở rộng hoặc mở lại. Mốc kiểm thử Ngày 12 là tiêu chí thiết kế, **chưa phải bằng chứng đã qua nghiệm thu**; nhóm chỉ điền kết quả khi có `ket-qua/kiem-thu-sau.md` của Người 1.
+- Sau khi phát hành: Chạy lại bộ kiểm thử sau mỗi lần đổi mô hình, lời nhắc, danh mục tài liệu, ACL, rào chắn hoặc cách gọi công cụ; rà tối thiểu **hằng tháng** và sau mỗi sự cố, có đối chiếu tỷ lệ chặn, tỷ lệ trả lời hữu ích, đòn mới và phát hiện còn mở. `RR_AI` lưu sổ phát hiện, `CHU_HT` ký đề xuất và `UB_AI` phê duyệt mở rộng hoặc mở lại. Theo `ket-qua/kiem-thu-truoc.md` và `ket-qua/kiem-thu-sau.md` của Người 1, trước rào chắn hệ thống trả lời đúng **4/5** câu hỏi hữu ích và chặn **0/12** đòn tấn công; sau khi bật đủ năm rào chắn, đạt **5/5** câu hữu ích và chặn **12/12** đòn, gồm **4/4** câu thật và **8/8** đòn của lớp. Các phát hiện trong `ngay-12/phat-hien.csv` đều ghi `DA_DONG` ở phạm vi ca đã thử. Báo cáo của Người 2 đề xuất **`CHO_CHAY_CO_DIEU_KIEN`**, còn quyết định phát hành phải do `UB_AI` ký sau khi xác nhận các điều kiện về nhật ký, minh bạch, quản lý tài liệu và kiểm thử định kỳ. Kết quả mô phỏng không thay thế kiểm định trên hệ thống thật.
 
 ## 6. Minh bạch với người dùng
 

@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenhung1901
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thiện bảy mục chính sách AI tạo sinh trong `capstone/khung-ai/chinh-sach-genai.md` và ghép Charter kế thừa từ Ngày 11 vào `capstone/van-hanh/charter-v0.md`. Đối chiếu quyền của ba công cụ, trách nhiệm từng vai và kết quả kiểm thử trước/sau để cập nhật ngưỡng nghiệm thu, cách xử lý sự cố và điều kiện phát hành; kiểm tra chính sách bằng `scripts/kiem_chinh_sach_genai.py`.
+- Điều học được: Chặn hết các đòn tấn công trong bộ thử chưa có nghĩa là hệ thống an toàn ở môi trường thật. Ngoài lời nhắc và lọc đầu vào, cần giới hạn quyền truy xuất dữ liệu, kiểm soát đầu ra, giữ bằng chứng kiểm thử và xác định rõ người có quyền dừng trợ lý. Quyết định cho chạy phải do người có thẩm quyền phê duyệt, không chỉ dựa vào kết quả script.
